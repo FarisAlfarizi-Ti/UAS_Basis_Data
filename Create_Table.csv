@@ -1,0 +1,49 @@
+Number,Elapsed,Statement,Feedback,Rows
+1,0.04,"ALTER TABLE departments DROP CONSTRAINT ""DEPT_MGR_FK""",Table altered.,0
+2,0.07,DROP TABLE job_grades,Table dropped.,0
+3,0.14,DROP TABLE job_history,Table dropped.,0
+4,0.18,DROP TABLE employees,Table dropped.,0
+5,0.11,DROP TABLE jobs,Table dropped.,0
+6,0.08,DROP TABLE departments,Table dropped.,0
+7,0.10,DROP TABLE locations,Table dropped.,0
+8,0.08,DROP TABLE countries,Table dropped.,0
+9,0.08,DROP TABLE regions,Table dropped.,0
+10,0.03,"CREATE TABLE ""REGIONS"" 
+   (""REGION_ID"" NUMBER CONSTRAINT ""R",Table created.,0
+11,0.03,"CREATE TABLE ""COUNTRIES"" 
+   (""COUNTRY_ID"" CHAR(2) CONSTRAIN",Table created.,0
+12,0.03,"ALTER TABLE ""COUNTRIES"" ADD CONSTRAINT ""COUNTR_REG_FK"" FOREI",Table altered.,0
+13,0.03,"CREATE TABLE ""LOCATIONS"" 
+   (""LOCATION_ID"" NUMBER(4,0), 
+  ",Table created.,0
+14,0.04,"ALTER TABLE ""LOCATIONS"" ADD CONSTRAINT ""LOC_C_ID_FK"" FOREIGN",Table altered.,0
+15,0.04,"CREATE TABLE ""DEPARTMENTS"" 
+   (""DEPARTMENT_ID"" NUMBER(4,0),",Table created.,0
+16,0.03,"ALTER TABLE ""DEPARTMENTS"" ADD CONSTRAINT ""DEPT_LOC_FK"" FOREI",Table altered.,0
+17,0.02,"CREATE TABLE ""JOBS"" 
+   (""JOB_ID"" VARCHAR2(10), 
+    ""JOB_TI",Table created.,0
+18,0.05,"CREATE TABLE ""EMPLOYEES"" 
+   (""EMPLOYEE_ID"" NUMBER(6,0), 
+  ",Table created.,0
+19,0.03,"ALTER TABLE ""EMPLOYEES"" ADD CONSTRAINT ""EMP_DEPT_FK"" FOREIGN",Table altered.,0
+20,0.02,"ALTER TABLE ""EMPLOYEES"" ADD CONSTRAINT ""EMP_JOB_FK"" FOREIGN ",Table altered.,0
+21,0.02,"ALTER TABLE ""EMPLOYEES"" ADD CONSTRAINT ""EMP_MANAGER_FK"" FORE",Table altered.,0
+22,0.03,"ALTER TABLE ""DEPARTMENTS"" ADD CONSTRAINT ""DEPT_MGR_FK"" FOREI",Table altered.,0
+23,0.01,"CREATE TABLE ""JOB_GRADES"" 
+   (""GRADE_LEVEL"" VARCHAR2(3), 
+ ",Table created.,0
+24,0.03,"CREATE TABLE ""JOB_HISTORY"" 
+   (""EMPLOYEE_ID"" NUMBER(6,0) CO",Table created.,0
+25,0.03,"ALTER TABLE ""JOB_HISTORY"" ADD CONSTRAINT ""JHIST_DEPT_FK"" FOR",Table altered.,0
+26,0.03,"ALTER TABLE ""JOB_HISTORY"" ADD CONSTRAINT ""JHIST_JOB_FK"" FORE",Table altered.,0
+27,0.04,"INSERT INTO regions (region_id, region_name) VALUES (1,'Euro",1 row(s) inserted.,1
+28,0.01,"INSERT INTO regions (region_id, region_name) VALUES (2,'Amer",1 row(s) inserted.,1
+29,0.00,"INSERT INTO regions (region_id, region_name) VALUES (3,'Asia",1 row(s) inserted.,1
+30,0.00,"INSERT INTO regions (region_id, region_name) VALUES (4,'Midd",1 row(s) inserted.,1
+31,0.02,"INSERT INTO countries (country_id, country_name, region_id) ",1 row(s) inserted.,1
+32,0.01,"INSERT INTO countries (country_id, country_name, region_id) ",1 row(s) inserted.,1
+33,0.01,"INSERT INTO countries (country_id, country_name, region_id) ",1 row(s) inserted.,1
+34,0.00,"INSERT INTO countries (country_id, country_name, region_id) ",1 row(s) inserted.,1
+35,0.02,"ALTER TABLE departments ENABLE CONSTRAINT ""DEPT_MGR_FK""",Table altered.,0
+36,0.00,SELECT COUNT(*) FROM employees,Statement processed.,1

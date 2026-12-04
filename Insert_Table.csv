@@ -1,0 +1,136 @@
+Number,Elapsed,Statement,Feedback,Rows
+1,0.03,"INSERT INTO regions (region_id, region_name) VALUES (1,'Euro","ORA-00001: unique constraint (ID_B633_SQL_S37.REG_ID_PK) violated on table ID_B633_SQL_S37.REGIONS columns (REGION_ID)
+ORA-03301: (ORA-00001 details) row with column values (REGION_ID:1) already exists",
+2,0.01,"INSERT INTO regions (region_id, region_name) VALUES (2,'Amer","ORA-00001: unique constraint (ID_B633_SQL_S37.REG_ID_PK) violated on table ID_B633_SQL_S37.REGIONS columns (REGION_ID)
+ORA-03301: (ORA-00001 details) row with column values (REGION_ID:2) already exists",
+3,0.01,"INSERT INTO regions (region_id, region_name) VALUES (3,'Asia","ORA-00001: unique constraint (ID_B633_SQL_S37.REG_ID_PK) violated on table ID_B633_SQL_S37.REGIONS columns (REGION_ID)
+ORA-03301: (ORA-00001 details) row with column values (REGION_ID:3) already exists",
+4,0.00,"INSERT INTO regions (region_id, region_name) VALUES (4,'Midd","ORA-00001: unique constraint (ID_B633_SQL_S37.REG_ID_PK) violated on table ID_B633_SQL_S37.REGIONS columns (REGION_ID)
+ORA-03301: (ORA-00001 details) row with column values (REGION_ID:4) already exists",
+5,0.01,"INSERT INTO countries (country_id, country_name, region_id) ","ORA-00001: unique constraint (ID_B633_SQL_S37.COUNTRY_C_ID_PK) violated on table ID_B633_SQL_S37.COUNTRIES columns (COUNTRY_ID)
+ORA-03301: (ORA-00001 details) row with column values (COUNTRY_ID:'CA') already exists",
+6,0.01,"INSERT INTO countries (country_id, country_name, region_id) ","ORA-00001: unique constraint (ID_B633_SQL_S37.COUNTRY_C_ID_PK) violated on table ID_B633_SQL_S37.COUNTRIES columns (COUNTRY_ID)
+ORA-03301: (ORA-00001 details) row with column values (COUNTRY_ID:'DE') already exists",
+7,0.01,"INSERT INTO countries (country_id, country_name, region_id) ","ORA-00001: unique constraint (ID_B633_SQL_S37.COUNTRY_C_ID_PK) violated on table ID_B633_SQL_S37.COUNTRIES columns (COUNTRY_ID)
+ORA-03301: (ORA-00001 details) row with column values (COUNTRY_ID:'UK') already exists",
+8,0.00,"INSERT INTO countries (country_id, country_name, region_id) ","ORA-00001: unique constraint (ID_B633_SQL_S37.COUNTRY_C_ID_PK) violated on table ID_B633_SQL_S37.COUNTRIES columns (COUNTRY_ID)
+ORA-03301: (ORA-00001 details) row with column values (COUNTRY_ID:'US') already exists",
+9,0.06,"INSERT INTO locations (location_id, street_address, postal_c","ORA-00001: unique constraint (ID_B633_SQL_S37.LOC_ID_PK) violated on table ID_B633_SQL_S37.LOCATIONS columns (LOCATION_ID)
+ORA-03301: (ORA-00001 details) row with column values (LOCATION_ID:1800) already exists",
+10,0.01,"INSERT INTO locations (location_id, street_address, postal_c","ORA-00001: unique constraint (ID_B633_SQL_S37.LOC_ID_PK) violated on table ID_B633_SQL_S37.LOCATIONS columns (LOCATION_ID)
+ORA-03301: (ORA-00001 details) row with column values (LOCATION_ID:2500) already exists",
+11,0.01,"INSERT INTO locations (location_id, street_address, postal_c","ORA-00001: unique constraint (ID_B633_SQL_S37.LOC_ID_PK) violated on table ID_B633_SQL_S37.LOCATIONS columns (LOCATION_ID)
+ORA-03301: (ORA-00001 details) row with column values (LOCATION_ID:1400) already exists",
+12,0.01,"INSERT INTO locations (location_id, street_address, postal_c","ORA-00001: unique constraint (ID_B633_SQL_S37.LOC_ID_PK) violated on table ID_B633_SQL_S37.LOCATIONS columns (LOCATION_ID)
+ORA-03301: (ORA-00001 details) row with column values (LOCATION_ID:1500) already exists",
+13,0.01,"INSERT INTO locations (location_id, street_address, postal_c","ORA-00001: unique constraint (ID_B633_SQL_S37.LOC_ID_PK) violated on table ID_B633_SQL_S37.LOCATIONS columns (LOCATION_ID)
+ORA-03301: (ORA-00001 details) row with column values (LOCATION_ID:1700) already exists",
+14,0.02,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:10) already exists",
+15,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:20) already exists",
+16,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:50) already exists",
+17,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:60) already exists",
+18,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:80) already exists",
+19,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:90) already exists",
+20,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:110) already exists",
+21,0.01,"INSERT INTO departments (department_id, department_name, man","ORA-00001: unique constraint (ID_B633_SQL_S37.DEPT_ID_PK) violated on table ID_B633_SQL_S37.DEPARTMENTS columns (DEPARTMENT_ID)
+ORA-03301: (ORA-00001 details) row with column values (DEPARTMENT_ID:190) already exists",
+22,0.55,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'AD_PRES') already exists",
+23,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'AD_VP') already exists",
+24,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'AD_ASST') already exists",
+25,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'AC_MGR') already exists",
+26,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'AC_ACCOUNT') already exists",
+27,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'SA_MAN') already exists",
+28,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'SA_REP') already exists",
+29,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'ST_MAN') already exists",
+30,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'ST_CLERK') already exists",
+31,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'IT_PROG') already exists",
+32,0.01,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'MK_MAN') already exists",
+33,0.00,"INSERT INTO jobs (job_id, job_title, min_salary, max_salary)","ORA-00001: unique constraint (ID_B633_SQL_S37.JOB_ID_PK) violated on table ID_B633_SQL_S37.JOBS columns (JOB_ID)
+ORA-03301: (ORA-00001 details) row with column values (JOB_ID:'MK_REP') already exists",
+34,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:100) already exists",
+35,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:101) already exists",
+36,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:102) already exists",
+37,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:200) already exists",
+38,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:205) already exists",
+39,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:206) already exists",
+40,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:149) already exists",
+41,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:174) already exists",
+42,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:176) already exists",
+43,0.02,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:178) already exists",
+44,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:124) already exists",
+45,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:141) already exists",
+46,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:142) already exists",
+47,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:143) already exists",
+48,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:144) already exists",
+49,0.00,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:103) already exists",
+50,0.00,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:104) already exists",
+51,0.00,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:107) already exists",
+52,0.01,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:201) already exists",
+53,0.02,"INSERT INTO employees (employee_id,first_name,last_name,emai","ORA-00001: unique constraint (ID_B633_SQL_S37.EMP_ID_PK) violated on table ID_B633_SQL_S37.EMPLOYEES columns (EMPLOYEE_ID)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:202) already exists",
+54,0.02,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:200, START_DATE:17-Sep-1987) already exists",
+55,0.01,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:101, START_DATE:28-Oct-1993) already exists",
+56,0.02,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:200, START_DATE:01-Jul-1994) already exists",
+57,0.02,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:101, START_DATE:21-Sep-1989) already exists",
+58,0.01,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:176, START_DATE:01-Jan-1999) already exists",
+59,0.01,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:176, START_DATE:24-Mar-1998) already exists",
+60,0.01,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:122, START_DATE:01-Jan-1999) already exists",
+61,0.02,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:114, START_DATE:24-Mar-1998) already exists",
+62,0.01,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:102, START_DATE:13-Jan-1993) already exists",
+63,0.00,"INSERT INTO job_history (employee_id,start_date,end_date,job","ORA-00001: unique constraint (ID_B633_SQL_S37.JHIST_EMP_ID_ST_DATE_PK) violated on table ID_B633_SQL_S37.JOB_HISTORY columns (EMPLOYEE_ID, START_DATE)
+ORA-03301: (ORA-00001 details) row with column values (EMPLOYEE_ID:201, START_DATE:17-Feb-1996) already exists",
+64,0.01,"INSERT INTO job_grades (grade_level,lowest_sal,highest_sal) ",1 row(s) inserted.,1
+65,0.00,"INSERT INTO job_grades (grade_level,lowest_sal,highest_sal) ",1 row(s) inserted.,1
+66,0.01,"INSERT INTO job_grades (grade_level,lowest_sal,highest_sal) ",1 row(s) inserted.,1
+67,0.52,"INSERT INTO job_grades (grade_level,lowest_sal,highest_sal) ",1 row(s) inserted.,1
+68,0.00,"INSERT INTO job_grades (grade_level,lowest_sal,highest_sal) ",1 row(s) inserted.,1
+69,0.00,"INSERT INTO job_grades (grade_level,lowest_sal,highest_sal) ",1 row(s) inserted.,1
+70,0.03,"ALTER TABLE departments ENABLE CONSTRAINT ""DEPT_MGR_FK""",Table altered.,0
+71,0.03,"SELECT 'regions' AS tabel, COUNT(*) AS jumlah FROM regions 
+",8 rows selected.,8

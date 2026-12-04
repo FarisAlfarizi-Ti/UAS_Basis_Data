@@ -1,0 +1,12 @@
+Number,Elapsed,Statement,Feedback,Rows
+1,0.05,"SELECT d.department_name, 
+       NVL(SUM(e.salary), 0) AS m",Statement processed.,0
+2,0.01,"SELECT d.department_name, 
+       SUM(e.salary) AS monthly_c",Statement processed.,0
+3,0.02,"SELECT j.job_title, 
+       j.min_salary || ' – ' || j.max_s",Statement processed.,0
+4,0.03,"SELECT d.department_name, 
+       d.manager_id, 
+       m.la",Statement processed.,0
+5,0.02,"SELECT LEVEL AS position, 
+       LPAD(' ', 2*(LEVEL-1)) || ",Statement processed.,0
